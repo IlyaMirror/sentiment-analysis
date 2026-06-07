@@ -1,0 +1,14 @@
+kagglehub
+pandas
+numpy
+scikit-learn
+torch
+transformers
+datasets
+nltk
+pymorphy2
+tqdm
+matplotlib
+seaborn
+joblib
+optuna
